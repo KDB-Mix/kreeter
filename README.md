@@ -8,7 +8,7 @@ Made for Advent
 ___
 - To run it, clone it with `git clone https://github.com/KDB-Mix/kreeter`, then open your terminal in the new file
 - Make sure you have nodejs installed, then run `npm install` to install dependecies
-- Add the required env parameters to a new file called `.env`: `SLACK_BOT_TOKEN`, `SLACK_BOT_SIGNINGSECRET`, `CHANNEL_ID`
+- Add the required env parameters to a new file called `.env`: `SLACK_BOT_TOKEN`, `SLACK_BOT_SIGNINGSECRET`, `CHANNEL_ID`. `PORT` is optional
 - Run `npm dev`
 - Run `npm run build`
 - Run `npm start` to start the compiled file
