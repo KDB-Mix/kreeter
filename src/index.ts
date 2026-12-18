@@ -1,5 +1,4 @@
 import { App } from "@slack/bolt";
-import { event } from "@tauri-apps/api";
 import { config } from "dotenv";
 
 config()
